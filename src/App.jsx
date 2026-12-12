@@ -50,7 +50,7 @@ export default function App() {
     name: '',
     email: '',
     service: SERVICES[0].title,
-    budget: '$500 – $1,500',
+    budget: 'Starter Pack ($10 – $25)',
     message: '',
   });
   const [submitted, setSubmitted] = useState(false);
@@ -480,10 +480,9 @@ export default function App() {
                     value={formState.budget}
                     onChange={(e) => setFormState({ ...formState, budget: e.target.value })}
                   >
-                    <option value="< $500">&lt; $500 (Quick Task)</option>
-                    <option value="$500 – $1,500">$500 – $1,500</option>
-                    <option value="$1,500 – $5,000">$1,500 – $5,000</option>
-                    <option value="$5,000+">$5,000+ (Full Product)</option>
+                    <option value="Starter Pack ($10 – $25)">Starter Pack ($10 – $25)</option>
+                    <option value="Basic ($25 – $60)">Basic ($25 – $60)</option>
+                    <option value="Advanced ($60 – $100)">Advanced ($60 – $100)</option>
                   </select>
                 </div>
 
