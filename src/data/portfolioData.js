@@ -111,7 +111,7 @@ export const EXPERIENCE = [
   {
     role: 'SDE Intern — AI & Automation',
     org: 'Healthcare AI & Automation',
-    period: 'Recent',
+    period: 'Completed Dec 2026',
     points: [
       'Built and tested AI-powered healthcare voice assistant workflows using Python, FastAPI, STT/TTS, and LLMs.',
       'Developed multilingual conversational AI systems for appointment booking and healthcare support.',
