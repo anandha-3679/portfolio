@@ -68,7 +68,7 @@ export const PROJECTS = [
     tech: ['React Native', 'Expo', 'Firebase', 'Gemini AI', 'Nutrition Science'],
     impact: 'Bridges clinical nutrition knowledge with everyday AI-guided habit building.',
     repoUrl: 'https://github.com/anandha-3679',
-    liveUrl: 'https://github.com/anandha-3679',
+    liveUrl: 'https://chia-nutrition.vercel.app/',
     featured: true,
   },
   {
@@ -85,7 +85,7 @@ export const PROJECTS = [
     tech: ['Python', 'FastAPI', 'LLMs', 'STT / TTS', 'Automation Testing'],
     impact: 'Streamlined multilingual patient onboarding and reduced manual booking friction.',
     repoUrl: 'https://github.com/anandha-3679',
-    liveUrl: 'https://github.com/anandha-3679',
+    liveUrl: 'https://hospital-voice-agent-4ssy.vercel.app/',
     featured: true,
   },
   {
@@ -102,7 +102,7 @@ export const PROJECTS = [
     tech: ['Deep Learning', 'Active Learning', 'Python', 'Medical Imaging', 'Web App'],
     impact: 'Reduces manual labeling effort while continuously improving model accuracy on chest X-rays.',
     repoUrl: 'https://github.com/anandha-3679',
-    liveUrl: 'https://github.com/anandha-3679',
+    liveUrl: 'https://annotation-platform-zeta.vercel.app/',
     featured: true,
   },
 ];
